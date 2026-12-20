@@ -5,7 +5,7 @@
         "threeandthree"
     ],
     "minimum_ap_version": "0.6.4",
-    "world_version": "14.0.2",
+    "world_version": "14.1.2",
     "compatible_version": 7,
     "version": 7,
     "components": [
@@ -14,7 +14,7 @@
             "type": "client"
         }
     ],
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-11-27/worlds_ladx_beta-14.0.2-py3-none-any.whl#sha256=1c5109b7ad0c2120d14d636858855db8b78aef54cdbdcbe40b28965e0625d56d",
-    "disk_space_kb": 392,
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_ladx_beta-14.1.2-py3-none-any.whl#sha256=6780ff0103bae940279e41d3f618d96f7056693e90fa547c20999f864493c5b3",
+    "disk_space_kb": 514,
     "igdb_id": 1028
 }
