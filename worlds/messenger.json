@@ -13,7 +13,7 @@
             "description": "Launch The Messenger.\nInstalls and checks for updates for the randomizer."
         }
     ],
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-09-07/worlds_messenger-0.16.0-py3-none-any.whl#sha256=dce16000a609079b66ddb191a06c2fe20adb5eb87fa24999dc88ce2d2bd48aa8",
-    "disk_space_mb": 1,
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_messenger-0.16.0-py3-none-any.whl#sha256=da3348f541bfec0a6f1542b054237b641e7384ad9762ec8a604ff24b83ead0ad",
+    "disk_space_kb": 87,
     "igdb_id": 71628
 }
