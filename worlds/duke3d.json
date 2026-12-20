@@ -1,13 +1,13 @@
 {
   "game": "Duke Nukem 3D",
-  "world_version": "0.0.1",
   "authors": [
     "rand(0)"
   ],
   "minimum_ap_version": "0.6.7",
   "compatible_version": 7,
   "version": 7,
-  "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-09-12/worlds_duke3d-0.0.1-py3-none-any.whl#sha256=3fc66b76414031e6c2baa6d5cde78e49868a89930a6ecb70c31cbd3748ecf6d3",
+  "world_version": "0.0.9",
+  "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_duke3d-0.0.9-py3-none-any.whl#sha256=653d13044f47075520fd75da82bf812200e19c0682c4c4d31f00485a802ea02f",
   "disk_space_kb": 116,
   "igdb_id": 342
 }
