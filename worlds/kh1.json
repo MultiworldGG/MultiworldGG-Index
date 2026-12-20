@@ -4,14 +4,14 @@
         "Gicu"
     ],
     "minimum_ap_version": "0.6.3",
-    "world_version": "0.11.0",
+    "world_version": "1.0.2",
     "components": [
         {
             "name": "KH1 Client",
             "type": "client"
         }
     ],
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-08-30/worlds_kh1-0.11.0-py3-none-any.whl#sha256=c7f00be3012480796b016bdea22a595ed0a12f1f414635de33eb5704bfa44094",
-    "disk_space_mb": 1,
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_kh1-1.0.2-py3-none-any.whl#sha256=9b690989be58f978586db46083fb4af638e3b28b24273ce2e1993f3b7f37b633",
+    "disk_space_kb": 74,
     "igdb_id": 1219
 }
