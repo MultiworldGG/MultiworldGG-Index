@@ -3,10 +3,10 @@
     "authors": [
         "MarioManTAW"
     ],
-    "world_version": "0.6.1",
+    "world_version": "0.6.2",
     "compatible_version": 7,
     "version": 7,
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-08-30/worlds_paint-0.6.1-py3-none-any.whl#sha256=ee2ffe9fd1d8781ef64050d6da95599c0b5539e2027f7864000a318b04ff099d",
-    "disk_space_mb": 1,
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_paint-0.6.2-py3-none-any.whl#sha256=e929a8fd38d503372f8221f841e7ab8b89deea07b9032d843819708ae51e7369",
+    "disk_space_kb": 10,
     "igdb_id": 0
 }
