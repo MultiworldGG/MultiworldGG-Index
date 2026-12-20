@@ -4,11 +4,11 @@
         "gerbiljames"
     ],
     "minimum_ap_version": "0.6.7",
-    "world_version": "6.0.6",
+    "world_version": "6.0.7",
     "minimum_patch_version": "6.0.0",
     "compatible_version": 7,
     "version": 7,
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-11-16/worlds_pokemon_crystal-6.0.6-py3-none-any.whl#sha256=cb9b0ecc01ab88120d6f252e151ed5863361e5d031a0dc7d1dfeb973324e55a9",
-    "disk_space_kb": 986,
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_pokemon_crystal-6.0.7-py3-none-any.whl#sha256=ed6b88017ccd7933e7a5815eff808789472185d1e123bc7d7f804ccd93921e77",
+    "disk_space_kb": 987,
     "igdb_id": 1514
 }
