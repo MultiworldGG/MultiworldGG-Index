@@ -38,7 +38,7 @@
             "type": "client"
         }
     ],
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-10-04/worlds_factorio_saws-0.9.5-py3-none-any.whl#sha256=789d89b3fc67b17a00f70bd79d6239babef28b45d7331ebaabb12083f8e6ca0d",
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_factorio_saws-0.9.5-py3-none-any.whl#sha256=79efd8bf5eddc11a1ae5980649d3a48251745b62ece906aa672381316226e0c6",
     "disk_space_kb": 877,
     "igdb_id": 263344
 }
