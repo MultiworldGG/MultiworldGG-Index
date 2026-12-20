@@ -1,13 +1,13 @@
 {
     "game": "Final Fantasy V Career Day",
-    "world_version": "0.0.1",
     "version": 7,
     "compatible_version": 7,
     "authors": [
         "Junglechief",
         "cleartonic"
     ],
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-09-12/worlds_ffvcd-0.0.1-py3-none-any.whl#sha256=96c2d2e8c31f5ce55537202f2a6123feaa0f2d810f4964d1fb8080d8bad3a763",
-    "disk_space_kb": 1482,
+    "world_version": "83.3.0",
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_ffvcd-83.3.0-py3-none-any.whl#sha256=748884c158491688679b4fbdc8e8ded5b3eb241d1ffaece1fcfafda497f064fd",
+    "disk_space_kb": 1484,
     "igdb_id": 419
 }
