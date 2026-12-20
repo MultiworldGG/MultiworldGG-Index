@@ -1,13 +1,13 @@
 {
+    "compatible_version": 7,
+    "version": 7,
     "game": "Star Wars Episode I Racer",
-    "world_version": "0.0.1",
     "authors": [
         "Johnny Hamcobbler"
     ],
     "minimum_ap_version": "0.6.0",
-    "compatible_version": 7,
-    "version": 7,
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-09-12/worlds_swr-0.0.1-py3-none-any.whl#sha256=4fb46a890dcf7d207f50ced2fe44b8ba6401ff7d0f728aee07f00d1d46e1d606",
-    "disk_space_kb": 16,
+    "world_version": "0.8.0",
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_swr-0.8.0-py3-none-any.whl#sha256=05ddc16787ba8673fe22164aee762020b51d3f69ad1dc5de5e05b8c91a6d0148",
+    "disk_space_kb": 17,
     "igdb_id": 154
 }
