@@ -1,6 +1,6 @@
 {
     "minimum_ap_version": "0.6.5",
-    "world_version": "2.0.9",
+    "world_version": "2.0.13",
     "authors": [
         "2dos",
         "AlmostSeagull",
@@ -20,7 +20,7 @@
             "type": "client"
         }
     ],
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-11-27/worlds_dk64-2.0.9-py3-none-any.whl#sha256=968d8d1203ceb3e4dacc8081d19a54ee5991df0f60564ffc4e043fce9bf06696",
-    "disk_space_kb": 1870,
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_dk64-2.0.13-py3-none-any.whl#sha256=b1358043834d147e55f5c82b6e438b8485668a106fc5949a43238a7c40c061db",
+    "disk_space_kb": 1878,
     "igdb_id": 1096
 }
