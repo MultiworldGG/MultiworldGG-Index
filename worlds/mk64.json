@@ -1,13 +1,13 @@
 {
     "game": "Mario Kart 64",
-    "world_version": "0.0.1",
     "authors": [
         "Edsploration"
     ],
     "minimum_ap_version": "0.6.7",
     "compatible_version": 7,
     "version": 7,
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-09-12/worlds_mk64-0.0.1-py3-none-any.whl#sha256=07342806dce0784285903bf57d2d5d7b93fb6583f50c9fa6499001f4855f291a",
+    "world_version": "0.2.7",
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_mk64-0.2.7-py3-none-any.whl#sha256=a9dc1b5c21226f86afba4f77c6cdc80335d469f518a9b8c3e06888a8c92576b1",
     "disk_space_kb": 127,
     "igdb_id": 2342
 }
