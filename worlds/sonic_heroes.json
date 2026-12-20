@@ -1,13 +1,13 @@
 {
     "game": "Sonic Heroes",
     "minimum_ap_version": "0.6.3",
-    "world_version": "2.1.0",
+    "world_version": "2.2.0",
     "authors": [
         "EthicalLogic"
     ],
     "compatible_version": 7,
     "version": 7,
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-08-30/worlds_sonic_heroes-2.1.0-py3-none-any.whl#sha256=4e9d987d4cc6c1cd483090a3438d7d451aeb2e890240dfd2f1da065215b0de61",
-    "disk_space_mb": 1,
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_sonic_heroes-2.2.0-py3-none-any.whl#sha256=e9d4e98c652076312f22fc0fce88c6067f7f6e1496e16322c47a180c7ca70dec",
+    "disk_space_kb": 215,
     "igdb_id": 4156
 }
