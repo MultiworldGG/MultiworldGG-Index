@@ -5,7 +5,7 @@
     ],
     "minimum_ap_version": "0.6.3",
     "world_version": "5.0.0",
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-11-27/worlds_lingo-5.0.0-py3-none-any.whl#sha256=d91d461458aa9b2c01f0c1c62766918942b654e68ef95b11d29ed58b3e6137db",
-    "disk_space_kb": 119,
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_lingo-5.0.0-py3-none-any.whl#sha256=18135dc288ae8506fa86d1a498785385bbacd4ed63d95b274790ff153d7d0824",
+    "disk_space_kb": 135,
     "igdb_id": 189169
 }
