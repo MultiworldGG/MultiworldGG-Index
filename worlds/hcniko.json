@@ -1,13 +1,13 @@
 {
     "game": "Here Comes Niko!",
-    "world_version": "0.8.5",
+    "world_version": "0.8.8",
     "authors": [
         "nieli"
     ],
     "minimum_ap_version": "0.6.3",
     "compatible_version": 7,
     "version": 7,
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-09-12/worlds_hcniko-0.8.5-py3-none-any.whl#sha256=2b899444eabcc6c3329d0d8d1075bcae7489688021d94674775a1435e60fcef9",
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_hcniko-0.8.8-py3-none-any.whl#sha256=52f56d4a3da55abdf8e35325ceb98ac0f2c25c0d6e766aaf96f1bb5ee6ecd30c",
     "disk_space_kb": 48,
     "igdb_id": 142405
 }
