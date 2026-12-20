@@ -1,13 +1,14 @@
 {
     "game": "Monster Sanctuary",
-    "world_version": "0.0.1",
-    "authors": [
-        "Saagael"
-    ],
     "minimum_ap_version": "0.6.7",
-    "compatible_version": 7,
+    "world_version": "0.3.3",
+    "authors": [
+        "OnlyLeafeon",
+        "MuratDevelopment"
+    ],
     "version": 7,
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-09-12/worlds_monster_sanctuary-0.0.1-py3-none-any.whl#sha256=0380c90eb3a5cfc2cc7b798a8b08ebc32a8a8a4a12217f395b5bce5630aa6e90",
-    "disk_space_kb": 162,
+    "compatible_version": 7,
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_monster_sanctuary-0.3.3-py3-none-any.whl#sha256=d32b52272f8aa513fbdea17ef2e200f9c46dad3a516f94dd5d40f8d20d7a2dea",
+    "disk_space_kb": 89,
     "igdb_id": 89594
 }
