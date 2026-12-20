@@ -1,13 +1,13 @@
 {
   "game": "Funi Raccoon Game",
   "minimum_ap_version": "0.6.7",
-  "world_version": "1.8.1",
+  "world_version": "1.8.2",
   "authors": [
     "Jeffdev"
   ],
   "compatible_version": 7,
   "version": 7,
-  "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-11-08/worlds_funi_raccoon-1.8.1-py3-none-any.whl#sha256=2cdc182bf8924c1b9c8804868532bfa4bdda86cab597ae307f896e8e68d114da",
+  "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_funi_raccoon-1.8.2-py3-none-any.whl#sha256=8abaccbe3fadd990422309c8325824708d0b8a6c216236daa922cb838838fcb2",
   "disk_space_kb": 23,
   "igdb_id": 333975
 }
