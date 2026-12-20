@@ -1,7 +1,7 @@
 {
     "game": "Donkey Kong Country",
-    "world_version": "1.2.2",
-    "minimum_ap_version": "0.6.5",
+    "world_version": "1.2.3",
+    "minimum_ap_version": "0.6.7",
     "authors": [
         "lx5"
     ],
@@ -13,7 +13,7 @@
             "type": "adjuster"
         }
     ],
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-08-30/worlds_dkc-1.2.2-py3-none-any.whl#sha256=db3853a42959e6e8be88b2afbfcf9ce5ab1abe965ebf9c69163b7ed9b7973171",
-    "disk_space_mb": 1,
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_dkc-1.2.3-py3-none-any.whl#sha256=0128540440ca4706a58b6c97a73438f584450d13433739305c57c95d76c6203a",
+    "disk_space_kb": 77,
     "igdb_id": 1090
 }
