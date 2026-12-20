@@ -15,7 +15,7 @@
             "type": "client"
         }
     ],
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-08-30/worlds_osu-1.3.2-py3-none-any.whl#sha256=b4c15902196836fd51ae0faf1cc9e4df902c9ec168cfc109a74f6170d17489b6",
-    "disk_space_mb": 1,
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_osu-1.3.2-py3-none-any.whl#sha256=d0bf9665e62d2f755fbf1aa8a73d35c7e94430b1186be9d582d772deac8bc732",
+    "disk_space_kb": 477,
     "igdb_id": 3012
 }
