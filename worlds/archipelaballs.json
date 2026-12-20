@@ -1,12 +1,12 @@
 {
   "game": "Archipelaballs",
-  "minimum_ap_version": "0.6.5",
-  "world_version": "1.0.1",
+  "minimum_ap_version": "0.6.7",
+  "world_version": "1.1.0",
   "authors": [
     "StellatedCUBE"
   ],
   "version": 7,
   "compatible_version": 7,
-  "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-08-30/worlds_archipelaballs-1.0.1-py3-none-any.whl#sha256=dc0c99114dd29e3136ff6aee10a12fce50082d04d7007297e3d4c5270bcb2bf7",
-  "disk_space_mb": 1
+  "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_archipelaballs-1.1.0-py3-none-any.whl#sha256=6ac2f9d1b5357ab5739806ff422f908a682cf7e0e9b2a59f2bfbe3f14394c712",
+  "disk_space_kb": 5
 }
