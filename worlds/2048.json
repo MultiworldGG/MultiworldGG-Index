@@ -1,7 +1,7 @@
 {
     "game": "2048",
     "minimum_ap_version": "0.6.7",
-    "world_version": "1.1.2",
+    "world_version": "1.1.3",
     "authors": [
         "Ishigh"
     ],
@@ -15,6 +15,6 @@
             "type": "client"
         }
     ],
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-08-30/worlds_2048-1.1.2-py3-none-any.whl#sha256=a100d08babd7b068f4c7a3a5faf3da103f9ef4c117b974783d048d7dfc7c7b48",
-    "disk_space_mb": 1
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_2048-1.1.3-py3-none-any.whl#sha256=e361f7b8da86a8f43fe7ba66b18262e3ac4d8fc3d96f3eaa13e8760e59015616",
+    "disk_space_kb": 14
 }
