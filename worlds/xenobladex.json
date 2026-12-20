@@ -5,7 +5,7 @@
         "Nina"
     ],
     "minimum_ap_version": "0.6.7",
-    "world_version": "0.3.2",
+    "world_version": "0.3.4",
     "compatible_version": 7,
     "version": 7,
     "components": [
@@ -14,7 +14,7 @@
             "type": "client"
         }
     ],
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-11-27/worlds_xenobladex-0.3.2-py3-none-any.whl#sha256=29378ef9752327db3614647c7dc7c41abf446e89abfc67c9d00b80c0559602a3",
-    "disk_space_kb": 344,
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_xenobladex-0.3.4-py3-none-any.whl#sha256=9a56516867cbad1f2cae94fa081766e8e2211138c9c91aa67882762067cfb52d",
+    "disk_space_kb": 352,
     "igdb_id": 2366
 }
