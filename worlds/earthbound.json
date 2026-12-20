@@ -4,8 +4,10 @@
         "Pink Switch"
     ],
     "minimum_ap_version": "0.6.3",
-    "world_version": "4.3.1",
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-08-30/worlds_earthbound-4.3.1-py3-none-any.whl#sha256=415aca56044c6006c602a7db98422df41386a8f8636147ac43d9785b7b2eb9e8",
-    "disk_space_mb": 1,
+    "world_version": "4.4.0",
+    "compatible_version": 7,
+    "version": 7,
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_earthbound-4.4.0-py3-none-any.whl#sha256=8e2d9a1ed30e1d093d99138c9bfb7120ee7190a64b7f4abf2d914c2077466747",
+    "disk_space_kb": 369,
     "igdb_id": 2899
 }
