@@ -5,9 +5,9 @@
     ],
     "version": 7,
     "compatible_version": 7,
-    "world_version": "0.17.0",
-    "minimum_ap_version": "0.6.3",
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-11-08/worlds_rotn-0.17.0-py3-none-any.whl#sha256=d082d4f4b30a957e90301f84e3d7dccf7029b0a283f94dde0e86388731335b4d",
-    "disk_space_kb": 20,
+    "world_version": "2.2.1",
+    "minimum_ap_version": "0.6.7",
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_rotn-2.2.1-py3-none-any.whl#sha256=f64efdda1770554c1397f35040362333f44e62b7d8dab7f7acd0012665a34e36",
+    "disk_space_kb": 22,
     "igdb_id": 214492
 }
