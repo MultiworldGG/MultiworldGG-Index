@@ -13,7 +13,7 @@
             "type": "client"
         }
     ],
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-11-27/worlds_albw-0.3.6-py3-none-any.whl#sha256=be55bce7935e732e4d98d23f99d445a748e8c4bebec755e582461bc4bee1aa3f",
-    "disk_space_kb": 8645,
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_albw-0.3.6-py3-none-any.whl#sha256=f2934138bd358d76df6dc72c33c6dcaa3031cded8e194826c17ebf0221371fd3",
+    "disk_space_kb": 8643,
     "igdb_id": 2909
 }
