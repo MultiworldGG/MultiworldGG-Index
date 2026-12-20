@@ -1,13 +1,13 @@
 {
     "game": "Nine Sols",
     "minimum_ap_version": "0.6.7",
-    "world_version": "0.7.1",
+    "world_version": "0.7.5",
+    "compatible_version": 7,
+    "version": 7,
     "authors": [
         "Ixrec"
     ],
-    "compatible_version": 7,
-    "version": 7,
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-11-27/worlds_nine_sols-0.7.1-py3-none-any.whl#sha256=9f1b62d13edf394f768c9476a70528a7912f984ca77e3f1ccc3615965074e86b",
-    "disk_space_kb": 4181,
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_nine_sols-0.7.5-py3-none-any.whl#sha256=c8632146b2478f5c8c371bcb4f9cb3a670fe06393a11e9fa763632b7fc04b6bd",
+    "disk_space_kb": 4187,
     "igdb_id": 194821
 }
