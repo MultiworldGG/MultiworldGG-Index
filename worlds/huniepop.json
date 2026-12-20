@@ -1,12 +1,12 @@
 {
     "game": "Hunie Pop",
-    "world_version": "3.0.0",
+    "world_version": "3.0.3",
     "authors": [
         "Dotsofdarkness"
     ],
     "compatible_version": 7,
     "version": 7,
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-11-27/worlds_huniepop-3.0.0-py3-none-any.whl#sha256=3bf831a5812e4f343818ba7bd430e7deabaf0c6299070a55f957f2e46ca091c4",
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_huniepop-3.0.3-py3-none-any.whl#sha256=c2c2fd6113917d0460d756d9671135180ec24a2cc9310e487a871fa37744d0bf",
     "disk_space_kb": 38,
     "igdb_id": 9655
 }
