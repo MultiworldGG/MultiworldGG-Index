@@ -1,11 +1,11 @@
 {
     "game": "Outer Wilds",
-    "world_version": "1.4.2",
+    "world_version": "1.4.3",
     "authors": [],
     "minimum_ap_version": "0.6.7",
     "compatible_version": 7,
     "version": 7,
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-11-27/worlds_outer_wilds-1.4.2-py3-none-any.whl#sha256=a127359d14cd9faef4ca361b408a56aa320674aab5f3544f3a54cd0bfe9f71ad",
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_outer_wilds-1.4.3-py3-none-any.whl#sha256=a1146b79574819554287d7161b9342a44ccf0eddc61f14f83ba4c5dbbd78af30",
     "disk_space_kb": 105,
     "igdb_id": 11737
 }
