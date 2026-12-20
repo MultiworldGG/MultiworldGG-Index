@@ -1,6 +1,6 @@
 {
     "minimum_ap_version": "0.6.3",
-    "world_version": "1.1.14",
+    "world_version": "1.1.15",
     "game": "Wargroove 2",
     "authors": [
         "Fly Hyping",
@@ -8,15 +8,13 @@
         "Akblabla",
         "Luminary Lytra"
     ],
-    "compatible_version": 7,
-    "version": 7,
     "components": [
         {
             "name": "Wargroove 2 Client",
             "type": "client"
         }
     ],
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-11-08/worlds_wargroove2-1.1.14-py3-none-any.whl#sha256=e2a4ad7ca368d01a4846fbe9b4664b031a9214ee121de1be78ecc11a26cb5fbd",
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_wargroove2-1.1.15-py3-none-any.whl#sha256=2ebea71d3b4d1882115d7f46649c7dbe4f5afa6e12ac1d9c83279075f9f91a31",
     "disk_space_kb": 1894,
     "igdb_id": 27441
 }
