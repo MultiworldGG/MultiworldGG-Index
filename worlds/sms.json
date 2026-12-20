@@ -5,7 +5,7 @@
         "Joshark"
     ],
     "minimum_ap_version": "0.6.7",
-    "world_version": "0.6.3",
+    "world_version": "0.6.6",
     "compatible_version": 7,
     "version": 7,
     "components": [
@@ -14,7 +14,7 @@
             "type": "client"
         }
     ],
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-11-27/worlds_sms-0.6.3-py3-none-any.whl#sha256=c5c506ef5e994cf418f73bc3d3bc16b1618304010c167151dd92c6bc8c8a2edb",
-    "disk_space_kb": 131,
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_sms-0.6.6-py3-none-any.whl#sha256=cd30c38df83ea87d7fe27bddd30c5b6c8f86cd9748cb59c6b65aab7c8eb2439e",
+    "disk_space_kb": 132,
     "igdb_id": 1075
 }
