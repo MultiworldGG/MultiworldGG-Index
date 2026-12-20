@@ -1,13 +1,13 @@
 {
     "game": "Dark Souls II",
-    "world_version": "0.0.1",
     "minimum_ap_version": "0.6.4",
     "authors": [
         "WildBunnie"
     ],
     "compatible_version": 7,
     "version": 7,
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-09-12/worlds_dark_souls_2-0.0.1-py3-none-any.whl#sha256=6bca30d44036490b86942dff72bb0390707e29e10110eb868defac8e459b2292",
-    "disk_space_kb": 87,
+    "world_version": "0.6.0",
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_dark_souls_2-0.6.0-py3-none-any.whl#sha256=bb9ea2f81b07b6239b29804466ab9f882588157992348aa0fdf15daf926f3680",
+    "disk_space_kb": 88,
     "igdb_id": 2368
 }
