@@ -13,7 +13,7 @@
             "type": "client"
         }
     ],
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-11-27/worlds_factorio-0.0.1-py3-none-any.whl#sha256=4f0c2b7ed00dc89c13ca62752322b22cde748c4c91fa8878c6928abf3e57a956",
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_factorio-0.0.1-py3-none-any.whl#sha256=c58397acbace55891b2a0404b3da8f3f0d908160f29448da8519d1183e04eeb5",
     "disk_space_kb": 1061,
     "igdb_id": 7046
 }
