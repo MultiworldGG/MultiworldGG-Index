@@ -1,13 +1,13 @@
 {
   "game": "Mega Man Zero 3",
-  "world_version": "0.4.1",
+  "world_version": "0.5.0",
   "minimum_ap_version": "0.6.7",
   "authors": [
     "Stingrays110"
   ],
   "compatible_version": 7,
   "version": 7,
-  "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-10-17/worlds_mmzero3-0.4.1-py3-none-any.whl#sha256=6f271099bec4903399f1218121873fde3d63d1bcd4f78803b5f95b65b3c7b286",
-  "disk_space_kb": 209,
+  "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_mmzero3-0.5.0-py3-none-any.whl#sha256=be14201bb9ca9980e58916ba3fc21c01a05c216222948accdbca29ff192f06b3",
+  "disk_space_kb": 846,
   "igdb_id": 1777
 }
