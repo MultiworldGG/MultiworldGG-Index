@@ -2,11 +2,13 @@
     "compatible_version": 7,
     "version": 7,
     "game": "Ratchet & Clank 2",
-    "world_version": "0.6.4",
-    "minimum_ap_version": "0.5.0",
+    "world_version": "0.6.5",
+    "minimum_ap_version": "0.6.7",
     "authors": [
+        "AmondoVagyok",
         "Evilwb",
-        "JacobMIX"
+        "JacobMIX",
+        "Pecomare"
     ],
     "components": [
         {
@@ -14,7 +16,7 @@
             "type": "client"
         }
     ],
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-09-07/worlds_rac2-0.6.4-py3-none-any.whl#sha256=7971480e870cd1d0cf49421e8cd72820cb4ca385016b87a268b50eb9f84b7255",
-    "disk_space_mb": 1,
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_rac2-0.6.5-py3-none-any.whl#sha256=df5784a74e6c0e6b4652ff510bc10c32d99603cfbfc59ebdbc8179427c239a9a",
+    "disk_space_kb": 96,
     "igdb_id": 1770
 }

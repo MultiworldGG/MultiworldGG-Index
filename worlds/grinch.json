@@ -4,11 +4,11 @@
     "MarioSpore",
     "SomeJakeGuy"
   ],
-  "world_version": "1.6.4",
+  "world_version": "1.6.7",
   "minimum_ap_version": "0.6.8",
   "version": 7,
   "compatible_version": 7,
-  "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-11-08/worlds_grinch-1.6.4-py3-none-any.whl#sha256=951156643955f66cfb8da0753e152bce58211450430908031f3fcd9b163138d8",
-  "disk_space_kb": 60,
+  "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_grinch-1.6.7-py3-none-any.whl#sha256=0c451d1aa9f109add1007d7100cf1ad08880d5cc74853a45ec83fbdb1976a375",
+  "disk_space_kb": 61,
   "igdb_id": 15487
 }

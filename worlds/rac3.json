@@ -2,8 +2,8 @@
     "compatible_version": 7,
     "version": 7,
     "game": "Ratchet and Clank 3",
-    "world_version": "0.7.5",
-    "minimum_ap_version": "0.5.0",
+    "world_version": "0.8.1",
+    "minimum_ap_version": "0.6.7",
     "authors": [
         "Taoshi",
         "1theory",
@@ -18,7 +18,7 @@
             "description": "Launch the Client for connecting to Ratchet and Clank 3 [PlayStation 2]"
         }
     ],
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-11-27/worlds_rac3-0.7.5-py3-none-any.whl#sha256=671d8ccc9af30b3f0abcddac62612f6bfa9e7cebf2b7e0c17fb1f8280460cef7",
-    "disk_space_kb": 2904,
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_rac3-0.8.1-py3-none-any.whl#sha256=38c7ab6caa9df61461b4f3bfa970041738e8f7a243611bf76298ba6980165650",
+    "disk_space_kb": 2951,
     "igdb_id": 1773
 }

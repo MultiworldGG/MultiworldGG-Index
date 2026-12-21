@@ -1,14 +1,15 @@
 {
     "game": "Pseudoregalia",
-    "world_version": "0.10.2",
-    "authors": [
-        "LittleMeowMeow",
-        "qwint"
-    ],
-    "minimum_ap_version": "0.6.2",
+    "minimum_ap_version": "0.6.7",
+    "world_version": "0.11.0",
     "compatible_version": 7,
     "version": 7,
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-08-30/worlds_pseudoregalia-0.10.2-py3-none-any.whl#sha256=dafff521cf4c14f77fbddb3719d7eab599ffb43d1d5047664ebd23c1c67b0040",
-    "disk_space_mb": 1,
+    "authors": [
+        "LittleMeowMeow",
+        "qwint",
+        "highrow623"
+    ],
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_pseudoregalia-0.11.0-py3-none-any.whl#sha256=3c26732a4bc5efc79aac1c035d68612fc484ed6bc3f4c0683faec1cccffad0bb",
+    "disk_space_kb": 47,
     "igdb_id": 259465
 }

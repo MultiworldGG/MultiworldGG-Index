@@ -7,7 +7,7 @@
     "minimum_ap_version": "0.6.7",
     "compatible_version": 7,
     "version": 7,
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-09-12/worlds_kdl3-0.0.1-py3-none-any.whl#sha256=5ac09e272d329c4a6a010bda76d83b274745f80005c5126514e86c76521160ac",
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_kdl3-0.0.1-py3-none-any.whl#sha256=594371a81e6ef977b1eca1724192ea26403fe657a8a906926ef4ae47305ff271",
     "disk_space_kb": 104,
     "igdb_id": 3720
 }

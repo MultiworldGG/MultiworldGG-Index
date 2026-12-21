@@ -1,6 +1,6 @@
 {
     "game": "Lego Star Wars: The Complete Saga",
-    "world_version": "2.0.0",
+    "world_version": "2.0.1",
     "minimum_ap_version": "0.6.8",
     "_comment_minimum_ap_version": [
         "Empty And() rules are bugged in AP 0.6.7, and fixed in AP 0.6.8"
@@ -16,7 +16,7 @@
             "type": "client"
         }
     ],
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-11-27/worlds_lego_star_wars_tcs-2.0.0-py3-none-any.whl#sha256=7567ab570411868d3a88ba0fd9ee95c6ea30f3dd06aa027757bf15e1c639ff1b",
-    "disk_space_kb": 502,
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_lego_star_wars_tcs-2.0.1-py3-none-any.whl#sha256=ca45e23da3fe8708239965d58d419e45223a43f57e1f734a7aae5b289ef645b9",
+    "disk_space_kb": 503,
     "igdb_id": 2682
 }

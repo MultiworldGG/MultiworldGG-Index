@@ -4,7 +4,7 @@
         "Pink Switch"
     ],
     "minimum_ap_version": "0.6.7",
-    "world_version": "2.0.0",
+    "world_version": "2.0.1",
     "compatible_version": 7,
     "version": 7,
     "components": [
@@ -13,7 +13,7 @@
             "type": "client"
         }
     ],
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-08-30/worlds_melee-2.0.0-py3-none-any.whl#sha256=bc786cdf05bbd1a0ed87f1aac285e4fed6a444c707d63fe193e5ebde74e5ede8",
-    "disk_space_mb": 1,
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_melee-2.0.1-py3-none-any.whl#sha256=56f92fa763e7a087b256accd8cf78be962dd55637844f97c9a4342e0c1900675",
+    "disk_space_kb": 73,
     "igdb_id": 1627
 }

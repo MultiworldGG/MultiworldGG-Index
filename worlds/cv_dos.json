@@ -4,10 +4,10 @@
         "Pink Switch"
     ],
     "minimum_ap_version": "0.6.7",
-    "world_version": "3.1.0",
+    "world_version": "3.1.1",
     "compatible_version": 7,
     "version": 7,
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-10-17/worlds_cv_dos-3.1.0-py3-none-any.whl#sha256=31fc286a10b0d3e1338bb56ed50696807ac29722b1aebcfd2f8e8bdfc62c2eb1",
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_cv_dos-3.1.1-py3-none-any.whl#sha256=a07d79886bafbdd87a562c1ebcec91d2e53b45e7e4863c6495bd17194566ee1a",
     "disk_space_kb": 106,
     "igdb_id": 1136
 }

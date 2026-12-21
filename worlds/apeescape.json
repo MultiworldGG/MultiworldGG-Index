@@ -8,7 +8,7 @@
     "version": 7,
     "compatible_version": 7,
     "game": "Ape Escape",
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-08-30/worlds_apeescape-0.9.10-py3-none-any.whl#sha256=327b515685c43e700edf79065f98616b6f6ff5e472598ae2e2a9fea2009103d2",
-    "disk_space_mb": 1,
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_apeescape-0.9.10-py3-none-any.whl#sha256=5db3fbf20fc4fed1afc95a347cda3c2e4cd307c46a08b4308508586710a8338d",
+    "disk_space_kb": 151,
     "igdb_id": 3762
 }

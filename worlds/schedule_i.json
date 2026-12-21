@@ -1,13 +1,13 @@
 {
     "game": "Schedule I",
     "minimum_ap_version": "0.6.6",
-    "world_version": "3.6.4",
+    "world_version": "3.6.6",
     "authors": [
         "MacH8s"
     ],
     "compatible_version": 7,
     "version": 7,
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-09-12/worlds_schedule_i-3.6.4-py3-none-any.whl#sha256=aa1ed1ebf29ebaed146840eaaeff29e8c7db4ea5e0a21c7c9247fb94a6043c4e",
-    "disk_space_kb": 37,
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_schedule_i-3.6.6-py3-none-any.whl#sha256=5600a4521d67ddab3c611ab96996fd4ac1ff3e00fe2dd37de0f4db47d46ff6b8",
+    "disk_space_kb": 38,
     "igdb_id": 328373
 }

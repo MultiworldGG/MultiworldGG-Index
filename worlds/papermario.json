@@ -1,5 +1,5 @@
 {
-    "world_version": "0.6.10",
+    "world_version": "0.7.1",
     "minimum_ap_version": "0.6.7",
     "game": "Paper Mario",
     "compatible_version": 7,
@@ -8,7 +8,13 @@
         "JKB",
         "icebound777"
     ],
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-11-27/worlds_papermario-0.6.10-py3-none-any.whl#sha256=4b3e7bf43499f67fe977cac61a2f001652075ba6ca615615c7208119ae8857a1",
-    "disk_space_kb": 1500,
+    "components": [
+        {
+            "name": "Paper Mario Client",
+            "type": "client"
+        }
+    ],
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_papermario-0.7.1-py3-none-any.whl#sha256=d7e9ba34d20bd6246eba799421ea75b60a04d84eb7b29d7d33120a8d16a64a06",
+    "disk_space_kb": 2811,
     "igdb_id": 3340
 }

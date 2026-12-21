@@ -1,6 +1,6 @@
 {
   "game": "Pokemon Snap",
-  "world_version": "0.10.0",
+  "world_version": "0.11.0",
   "minimum_ap_version": "0.6.7",
   "authors": [
     "ArsonAssassin",
@@ -17,7 +17,7 @@
       "type": "client"
     }
   ],
-  "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-11-08/worlds_pokemon_snap-0.10.0-py3-none-any.whl#sha256=396070001cb69c1eeb5ca97548a05bb0500edab31dede140f160e3d6660527db",
-  "disk_space_kb": 90,
+  "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_pokemon_snap-0.11.0-py3-none-any.whl#sha256=b60757f94d4e81720a2886de10d47c517284ba9e924aae3311d159c19ce697c0",
+  "disk_space_kb": 101,
   "igdb_id": 2324
 }

@@ -7,13 +7,13 @@
     ],
     "igdb_id": 17832,
     "minimum_ap_version": "0.6.4",
-    "world_version": "1.3.2",
+    "world_version": "1.3.3",
     "components": [
         {
             "name": "Don't Starve Together Client",
             "type": "client"
         }
     ],
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-08-30/worlds_dontstarvetogether-1.3.2-py3-none-any.whl#sha256=8eb13264ed27fae9cdb02cc695d6272fcdfacd26c0963e9babdcfc81e50c06ed",
-    "disk_space_mb": 1
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_dontstarvetogether-1.3.3-py3-none-any.whl#sha256=ced6cfd2acdc68e7aff1741412728549a0527e4cec7260dfd53c875e8de04654",
+    "disk_space_kb": 78
 }

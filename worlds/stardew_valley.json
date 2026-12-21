@@ -7,10 +7,10 @@
         "Noa (Entrance Randomizer)"
     ],
     "minimum_ap_version": "0.6.7",
-    "world_version": "8.1.14",
+    "world_version": "8.1.16",
     "compatible_version": 7,
     "version": 7,
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-11-16/worlds_stardew_valley-8.1.14-py3-none-any.whl#sha256=9e8099d28307a4437622d275295dbfd7ed7804f36fa1ecf1463a22a0caaf7e53",
-    "disk_space_kb": 597,
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_stardew_valley-8.1.16-py3-none-any.whl#sha256=0b65eb72c35b11425b6e9c6740f98968f2e76cd19b0fcc0298b2e7a4572db38b",
+    "disk_space_kb": 599,
     "igdb_id": 17000
 }

@@ -1,12 +1,12 @@
 {
     "game": "Brotato",
-    "world_version": "0.18.1",
+    "world_version": "0.18.2",
     "authors": [
         "Rampaging Hippy"
     ],
     "compatible_version": 7,
     "version": 7,
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-11-16/worlds_brotato-0.18.1-py3-none-any.whl#sha256=2d605a15a20f99ba2844c755b7f50f0aad1c531f34304624bdebd7d81c172c1c",
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_brotato-0.18.2-py3-none-any.whl#sha256=864154604010efec01129b5e2bf54716f7ba6afdfb717f44f885ced4a7164d6e",
     "disk_space_kb": 52,
     "igdb_id": 199116
 }

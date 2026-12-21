@@ -12,8 +12,8 @@
     ],
     "igdb_id": 9061,
     "minimum_ap_version": "0.6.7",
-    "world_version": "0.2.20021110",
-    "world_friendly_version": "alpha03l",
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-09-20/worlds_cuphead-0.2.20021110-py3-none-any.whl#sha256=54f242fd92ac37c9657d26ac01282f9bc30edaa86e20785595b88ee4065416b1",
-    "disk_space_kb": 111
+    "world_version": "0.2.20021210",
+    "world_friendly_version": "alpha03m",
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_cuphead-0.2.20021210-py3-none-any.whl#sha256=3bd149bf64889cd6bc74e07a2b98915869d860b3ad18eccc2058c0424071f509",
+    "disk_space_kb": 113
 }

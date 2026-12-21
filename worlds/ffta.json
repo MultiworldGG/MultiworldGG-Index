@@ -1,13 +1,13 @@
 {
     "game": "Final Fantasy Tactics Advance",
-    "world_version": "0.0.1",
     "authors": [
         "spicynun"
     ],
     "minimum_ap_version": "0.4.4",
     "compatible_version": 7,
     "version": 7,
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-09-12/worlds_ffta-0.0.1-py3-none-any.whl#sha256=46a45db2f3af47d026bb523435edc8f56e34405ee43db2c37ef689d5c1b38d23",
+    "world_version": "0.6.5",
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_ffta-0.6.5-py3-none-any.whl#sha256=626bbf92ff3f7c10db5ba6a5c38437d757bac86ae79730637f32537f61e3d27b",
     "disk_space_kb": 194,
     "igdb_id": 414
 }

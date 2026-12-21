@@ -1,10 +1,12 @@
 {
-    "game": "Madou Monogatari Hanamaru Daiyouchienji",
-    "world_version": "0.0.1",
-    "authors": [],
     "compatible_version": 7,
     "version": 7,
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-09-12/worlds_madou-0.0.1-py3-none-any.whl#sha256=36c394b8214cbb336851151fc3c21428075deeb3defea88122685b32d2565d33",
+    "game": "Madou Monogatari Hanamaru Daiyouchienji",
+    "world_version": "1.0.7",
+    "authors": [
+        "Albrekka"
+    ],
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_madou-1.0.7-py3-none-any.whl#sha256=a1c256d2c16928e967177ded48ee86ea895e7fe326bcdc91b09b9c85a5fc0bcf",
     "disk_space_kb": 48,
     "igdb_id": 110397
 }

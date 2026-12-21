@@ -12,7 +12,7 @@
             "description": "Customize your ALttPR experience with sprites, color palettes, and more"
         }
     ],
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-10-04/worlds_alttp-5.1.0-py3-none-any.whl#sha256=6a34df5d8c71bf0c0d9d304b3fe43ee5d22842dc9603096427866d75b8d3c924",
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_alttp-5.1.0-py3-none-any.whl#sha256=712d94d2fead9fbb70f3635f92d1d28f03a23770087b5120164fbb871893cc3e",
     "disk_space_kb": 361,
     "igdb_id": 1026
 }

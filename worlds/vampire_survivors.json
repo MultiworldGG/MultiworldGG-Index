@@ -1,13 +1,13 @@
 {
     "game": "Vampire Survivors",
     "minimum_ap_version": "0.6.5",
-    "world_version": "0.3.2",
+    "world_version": "0.3.5",
     "authors": [
         "SW_CreeperKing"
     ],
     "compatible_version": 7,
     "version": 7,
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-08-30/worlds_vampire_survivors-0.3.2-py3-none-any.whl#sha256=e6c87245d03b349339a64ea0985506030f4d5296dd1ad432ddd2f5bdb2c7f34a",
-    "disk_space_mb": 1,
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_vampire_survivors-0.3.5-py3-none-any.whl#sha256=d920276e7755daa973c54787aeece00ac769ec0e0abd9c68394d1d49999def1f",
+    "disk_space_kb": 33,
     "igdb_id": 186725
 }

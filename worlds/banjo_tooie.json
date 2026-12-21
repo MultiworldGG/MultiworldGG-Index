@@ -6,7 +6,7 @@
         "Austin"
     ],
     "minimum_ap_version": "0.6.7",
-    "world_version": "4.13.1",
+    "world_version": "4.13.3",
     "compatible_version": 7,
     "version": 7,
     "components": [
@@ -15,7 +15,7 @@
             "type": "client"
         }
     ],
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-09-07/worlds_banjo_tooie-4.13.1-py3-none-any.whl#sha256=63968a249919449aba023c10271a0fdbe98a4cd548a24b365ec7b22f8f188c0e",
-    "disk_space_mb": 1,
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_banjo_tooie-4.13.3-py3-none-any.whl#sha256=57598dd62ae7db7f021e09c2a6755d192dd6ff10ca26c281b074df8426319ad9",
+    "disk_space_kb": 299,
     "igdb_id": 3418
 }

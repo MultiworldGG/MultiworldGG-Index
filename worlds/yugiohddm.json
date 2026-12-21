@@ -1,11 +1,12 @@
 {
     "game": "Yu-Gi-Oh! Dungeon Dice Monsters",
-    "world_version": "0.3.3",
+    "world_version": "0.3.4",
     "authors": [
         "Jumza"
     ],
     "compatible_version": 7,
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-08-30/worlds_yugiohddm-0.3.3-py3-none-any.whl#sha256=b18ed21cfafe2bc100e0e232a962df8cc6b6f7f1a6e387ba9e149365292418b3",
-    "disk_space_mb": 1,
+    "version": 7,
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_yugiohddm-0.3.4-py3-none-any.whl#sha256=538eee88c39b0d8e6c410796350c4f777d54dd56ba6faa928551a4281e673e25",
+    "disk_space_kb": 33,
     "igdb_id": 49211
 }

@@ -1,13 +1,11 @@
 {
   "game": "Hollow Knight: Silksong",
-  "world_version": "0.5.5",
+  "world_version": "0.6.1",
   "authors": [
     "BatAtVideoGames"
   ],
-  "compatible_version": 7,
-  "version": 7,
   "minimum_ap_version": "0.6.8",
-  "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-11-16/worlds_silksong-0.5.5-py3-none-any.whl#sha256=89633dcfcac107fbdcffae185db5856406812cfee83e5620e413f480f8ba60b5",
-  "disk_space_kb": 2146,
+  "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_silksong-0.6.1-py3-none-any.whl#sha256=b87a59af109d503ac8d5f57e13b357b1fca2dee738df218d9c2f5fdc38e3b499",
+  "disk_space_kb": 6663,
   "igdb_id": 115289
 }

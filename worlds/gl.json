@@ -11,7 +11,7 @@
             "type": "client"
         }
     ],
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-08-30/worlds_gl-2.1.7-py3-none-any.whl#sha256=c3f07ec6af1973afa8c07c6a6fb9239afca9a8fe6bb41142cd1bab31c366eaf4",
-    "disk_space_mb": 1,
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_gl-2.1.7-py3-none-any.whl#sha256=d7c04b98b41b2be7dc564b0657bcca6daf6c07508fbd643dbc0bf799e8a160eb",
+    "disk_space_kb": 377,
     "igdb_id": 3501
 }
