@@ -780,7 +780,7 @@
         "platforms": [
             "Nintendo 64"
         ],
-        "storyline": "",
+        "storyline": "On a dark and stormy night, two years after Gruntilda's defeat, Klungo continues his ongoing two-year effort to free the witch from beneath the boulder that crushed her following the final battle with Banjo & Kazooie in the previous game. Meanwhile, Banjo, Kazooie, Bottles, and Mumbo Jumbo are playing poker together at Banjo's house, with Kazooie constantly cheating, such as claiming Grunty's return so that she could steal some poker chips.\n\nSuddenly, Spiral Mountain experiences tremors like that of an earthquake, which disrupts Banjo and friends' game. The tremors were caused by a massive digging machine called the Hag 1, piloted by Grunty's sisters, Mingella and Blobbelda, who have come to rescue their sister. After the quake, Banjo says someone should go investigate. Kazooie claims to be too scared, so Mumbo bravely decides to go. Kazooie then reveals she was faking so she can steal some of his chips.\n\nWhen the witches arrive, Klungo expresses his grief of failing to save his mistress, but her sisters assure they got it covered. They use a spell to destroy the boulder trapping Grunty and reviving her from the dead, but as she climbs out, they realize she has withered away to nothing but an animate skeleton with robes. Grunty is not pleased about being a walking corpse, but Mingella and Blobbelda reassures their sister that they have a plan to restore her body, and she must come with them back to their castle. Having witnessed Grunty's escape from the boulder, Mumbo bolts back to the house, but is seen by the witches.\n\nThe skeletal Grunty runs after him, firing spells rapidly. Upon reaching the house, Mumbo rushes inside to warn Banjo, Kazooie and Bottles. Grunty then starts charging a powerful spell to destroy them all. Banjo & Kazooie see Gruntilda, and leave at once with Mumbo, but Bottles, believing it to be another trick, stays put and ends up getting obliterated along with the house. The witch sisters then leave Spiral Mountain in the Hag 1, heading for their castle, leaving behind some minions to destroy the area as well as Klungo.\n\nThe next morning, Banjo, Kazooie and Mumbo observe the damaged state of Spiral Mountain and their house. They witness Bottles crawling out of the ruins, dying and becoming a ghost. Mumbo is outraged by this turn of events and swears revenge. He tells Banjo and Kazooie to go after the witch before leaving behind the duo. Kazooie is excited to have another chance to beat Grunty again, but Banjo worries that this new adventure will not be as easy as the last one.",
         "keywords": [
             "aliens",
             "dinosaurs",
@@ -1554,7 +1554,7 @@
             "Xbox One",
             "Nintendo Switch"
         ],
-        "storyline": "Not applicable (minimal narrative, boss-rush focused).",
+        "storyline": "",
         "keywords": [
             "pirates",
             "ghosts",
@@ -1665,7 +1665,7 @@
     "cv_dos": {
         "igdb_id": "1136",
         "cover_url": "https://images.igdb.com/igdb/image/upload/t_thumb/cob9z0.png",
-        "artwork_url": "",
+        "artwork_url": "https://images.igdb.com/igdb/image/upload/t_logo_med/ar6pb6.png",
         "key_art_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/ar3nqf.png",
         "game_name": "Castlevania: Dawn of Sorrow",
         "igdb_name": "Castlevania: Dawn of Sorrow",
@@ -2020,7 +2020,7 @@
             "Nintendo 64",
             "Wii U"
         ],
-        "storyline": "",
+        "storyline": "King K. Rool returns in a gigantic mechanical island, with a large weapon called the Blast-O-Matic, in order to destroy Donkey Kong Island. However, due to the incompetence of the crew aboard, the island crashes and the Blast-O-Matic malfunctions. To buy some time, K. Rool has his soldiers capture Diddy Kong (after he challenged and fought the entire Kremling Krew on his own), Lanky Kong, Tiny Kong, and Chunky Kong before locking them up. In addition, he has his minions steal Donkey Kong's hoard of Golden Bananas. Squawks quickly tells DK what's going on and the quest to stop King K. Rool from blowing up DK Island is on!",
         "keywords": [
             "gravity",
             "minigames",
@@ -2634,8 +2634,8 @@
     "dsr": {
         "igdb_id": "81085",
         "cover_url": "https://images.igdb.com/igdb/image/upload/t_thumb/cobazz.png",
-        "artwork_url": "https://images.igdb.com/igdb/image/upload/t_logo_med/ar9u6.png",
-        "key_art_url": "",
+        "artwork_url": "",
+        "key_art_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/ar77b0.png",
         "game_name": "Dark Souls Remastered",
         "igdb_name": "Dark Souls: Remastered",
         "age_rating": "16",
@@ -3424,29 +3424,43 @@
         "release_date": 2017
     },
     "gl": {
-        "igdb_id": "",
-        "cover_url": "",
+        "igdb_id": "3501",
+        "cover_url": "https://images.igdb.com/igdb/image/upload/t_thumb/co91ob.png",
         "artwork_url": "",
         "key_art_url": "",
         "game_name": "Gauntlet Legends",
-        "igdb_name": "",
-        "age_rating": "MW",
-        "rating": [],
-        "player_perspectives": [],
-        "genres": [
-            "Multiplayer"
+        "igdb_name": "Gauntlet Legends",
+        "age_rating": "T",
+        "rating": [
+            "Animated Blood",
+            "Animated Violence",
+            "Blood"
         ],
-        "themes": [],
+        "player_perspectives": [
+            "Bird view / Isometric"
+        ],
+        "genres": [
+            "Role-playing (RPG)",
+            "Hack and slash/Beat 'em up"
+        ],
+        "themes": [
+            "Action",
+            "Fantasy"
+        ],
         "platforms": [
-            "Archipelago"
+            "Arcade"
         ],
         "storyline": "",
         "keywords": [
-            "hints",
-            "archipelago",
-            "multiworld"
+            "magic",
+            "death",
+            "bow and arrow",
+            "potion",
+            "melee",
+            "temporary invincibility",
+            "invisibility"
         ],
-        "release_date": ""
+        "release_date": 1998
     },
     "glassanimals": {
         "igdb_id": "",
@@ -4372,6 +4386,42 @@
         "keywords": [],
         "release_date": 2005
     },
+    "kh3": {
+        "igdb_id": "306474",
+        "cover_url": "https://images.igdb.com/igdb/image/upload/t_thumb/cocb25.png",
+        "artwork_url": "https://images.igdb.com/igdb/image/upload/t_logo_med/ar305a.png",
+        "key_art_url": "",
+        "game_name": "Kingdom Hearts III",
+        "igdb_name": "Kingdom Hearts III + Re Mind",
+        "age_rating": "12",
+        "rating": [
+            "Alcohol Reference",
+            "Fantasy Violence"
+        ],
+        "player_perspectives": [
+            "Third person"
+        ],
+        "genres": [
+            "Role-playing (RPG)",
+            "Hack and slash/Beat 'em up",
+            "Adventure"
+        ],
+        "themes": [
+            "Action",
+            "Fantasy",
+            "Drama",
+            "Kids"
+        ],
+        "platforms": [
+            "Xbox Series X|S",
+            "Nintendo Switch 2",
+            "PC (Microsoft Windows)",
+            "PlayStation 5"
+        ],
+        "storyline": "",
+        "keywords": [],
+        "release_date": 2021
+    },
     "kindergarten_2": {
         "igdb_id": "118637",
         "cover_url": "https://images.igdb.com/igdb/image/upload/t_thumb/co2vk4.png",
@@ -4731,8 +4781,7 @@
             "Comedy"
         ],
         "platforms": [
-            "Nintendo GameCube",
-            "Nintendo 3DS"
+            "Nintendo GameCube"
         ],
         "storyline": "One day, Luigi received an unexpected message: You've won a huge mansion! Naturally, He[sic] got very excited and called his brother, Mario. \"Mario? It's me, Luigi. I won myself a big mansion! Meet me there and we'll celebrate, what do you say?\"\n\nLuigi tried to follow the map to his new mansion, but the night was dark, and he became hopelessly lost in an eerie forest along the way. Finally, he came upon a gloomy mansion on the edge of the woods. According to the map, this mansion seemed to be the one Luigi was looking for. As soon as Luigi set foot in the mansion, he started to feel nervous. Mario, who should have arrived first, was nowhere to be seen. Not only that, but there were ghosts in the mansion!\n\nSuddenly, a ghost lunged at Luigi! \"Mario! Help meee!\" That's when a strange old man with a vacuum cleaner on his back appeared out of nowhere! This strange fellow managed to rescue Luigi from the ghosts, then the two of them escaped...\n\nIt just so happened that the old man, Professor Elvin Gadd, who lived near the house, was researching his favorite subject, ghosts. Luigi told Professor E. Gadd that his brother Mario was missing, so the Professor decided to give Luigi two inventions that would help him search for his brother.\n\nLuigi's not exactly known for his bravery. Can he get rid of all the prank-loving ghosts and find Mario?",
         "keywords": [
@@ -4891,29 +4940,37 @@
         "release_date": 2020
     },
     "melee": {
-        "igdb_id": "",
-        "cover_url": "",
-        "artwork_url": "",
+        "igdb_id": "1627",
+        "cover_url": "https://images.igdb.com/igdb/image/upload/t_thumb/co21yv.png",
+        "artwork_url": "https://images.igdb.com/igdb/image/upload/t_logo_med/ar2205.png",
         "key_art_url": "",
         "game_name": "Super Smash Bros. Melee",
-        "igdb_name": "",
-        "age_rating": "MW",
-        "rating": [],
-        "player_perspectives": [],
-        "genres": [
-            "Multiplayer"
+        "igdb_name": "Super Smash Bros. Melee",
+        "age_rating": "3",
+        "rating": [
+            "Comic Mischief",
+            "Mild Violence"
         ],
-        "themes": [],
+        "player_perspectives": [
+            "Side view"
+        ],
+        "genres": [
+            "Fighting",
+            "Platform"
+        ],
+        "themes": [
+            "Action"
+        ],
         "platforms": [
-            "Archipelago"
+            "Nintendo GameCube"
         ],
         "storyline": "",
         "keywords": [
-            "hints",
-            "archipelago",
-            "multiworld"
+            "mascot",
+            "archery",
+            "retroachievements"
         ],
-        "release_date": ""
+        "release_date": 2001
     },
     "meritous": {
         "igdb_id": "78479",
@@ -6149,7 +6206,8 @@
         "storyline": "Welcome to the Space Program! You're the newest recruit of Outer Wilds Ventures, a fledgling space program searching for answers in a strange, constantly evolving solar system. What lurks in the heart of the ominous Dark Bramble? Who built the alien ruins on the Moon? Can the endless time loop be stopped? Answers await you in the most dangerous reaches of space.\n\nThe planets of Outer Wilds are packed with hidden locations that change with the passage of time. Visit an underground city of before it's swallowed by sand, or explore the surface of a planet as it crumbles beneath your feet. Every secret is guarded by hazardous environments and natural catastrophes.\n\nStrap on your hiking boots, check your oxygen levels, and get ready to venture into space. Use a variety of unique gadgets to probe your surroundings, track down mysterious signals, decipher ancient alien writing, and roast the perfect marshmallow.",
         "keywords": [
             "exploration",
-            "time travel"
+            "time travel",
+            "time limit"
         ],
         "release_date": 2019
     },
@@ -6248,7 +6306,7 @@
             "Nintendo 64",
             "Wii U"
         ],
-        "storyline": "",
+        "storyline": "When Mario is invited to Princess Peach's Castle, it's hoisted up in the air thanks to Bowser stealing the Star Rod. With new partners in tow, Mario must journey around the Mushroom Kingdom, rescue the seven Star Spirits, and save Princess Peach.",
         "keywords": [
             "ghosts",
             "gravity",
@@ -7814,8 +7872,13 @@
         "key_art_url": "",
         "game_name": "Schedule I",
         "igdb_name": "Schedule I",
-        "age_rating": "NR",
-        "rating": [],
+        "age_rating": "18",
+        "rating": [
+            "Language",
+            "Simulated Gambling",
+            "Use of Drugs",
+            "Violence"
+        ],
         "player_perspectives": [
             "First person",
             "Third person"
@@ -7830,6 +7893,7 @@
             "Open world"
         ],
         "platforms": [
+            "Xbox Series X|S",
             "PC (Microsoft Windows)"
         ],
         "storyline": "The player arrives in Hyland Point after their uncle Nelson is arrested by police and their RV is destroyed by a rival cartel called the Benzies. Left with nothing but a motel room, the player begins building a drug operation from scratch while receiving guidance from Nelson over payphone calls from prison. As the player's enterprise grows, the Benzies continue to threaten and attack, forcing a choice between paying tribute to the cartel or fighting back to reclaim the city territory by territory.",
@@ -8636,7 +8700,7 @@
     "sonic_heroes": {
         "igdb_id": "4156",
         "cover_url": "https://images.igdb.com/igdb/image/upload/t_thumb/co9olx.png",
-        "artwork_url": "https://images.igdb.com/igdb/image/upload/t_logo_med/ar4l4o.png",
+        "artwork_url": "https://images.igdb.com/igdb/image/upload/t_logo_med/ar4l4l.png",
         "key_art_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/ar4lch.png",
         "game_name": "Sonic Heroes",
         "igdb_name": "Sonic Heroes",
@@ -8986,7 +9050,7 @@
     "stardew_valley": {
         "igdb_id": "17000",
         "cover_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coa93h.png",
-        "artwork_url": "",
+        "artwork_url": "https://images.igdb.com/igdb/image/upload/t_logo_med/ar7713.png",
         "key_art_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/ar4yuh.png",
         "game_name": "Stardew Valley",
         "igdb_name": "Stardew Valley",
@@ -9783,6 +9847,31 @@
         ],
         "release_date": 2003
     },
+    "tracker": {
+        "igdb_id": "",
+        "cover_url": "",
+        "artwork_url": "",
+        "key_art_url": "",
+        "game_name": "Universal Tracker",
+        "igdb_name": "",
+        "age_rating": "MW",
+        "rating": [],
+        "player_perspectives": [],
+        "genres": [
+            "Multiplayer"
+        ],
+        "themes": [],
+        "platforms": [
+            "Archipelago"
+        ],
+        "storyline": "",
+        "keywords": [
+            "hints",
+            "archipelago",
+            "multiworld"
+        ],
+        "release_date": ""
+    },
     "trackmania": {
         "igdb_id": "133807",
         "cover_url": "https://images.igdb.com/igdb/image/upload/t_thumb/cobh9g.png",
@@ -10142,7 +10231,7 @@
         "igdb_id": "124333",
         "cover_url": "https://images.igdb.com/igdb/image/upload/t_thumb/co46s3.png",
         "artwork_url": "https://images.igdb.com/igdb/image/upload/t_logo_med/arlq1.png",
-        "key_art_url": "",
+        "key_art_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/ar75mo.png",
         "game_name": "ULTRAKILL",
         "igdb_name": "Ultrakill",
         "age_rating": "M",
@@ -10244,7 +10333,7 @@
     "undertale_beta": {
         "igdb_id": "12517",
         "cover_url": "https://images.igdb.com/igdb/image/upload/t_thumb/cob1t2.png",
-        "artwork_url": "https://images.igdb.com/igdb/image/upload/t_logo_med/ar4vc.png",
+        "artwork_url": "https://images.igdb.com/igdb/image/upload/t_logo_med/ar76k9.png",
         "key_art_url": "",
         "game_name": "Undertale Beta",
         "igdb_name": "Undertale",
