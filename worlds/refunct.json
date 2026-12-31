@@ -1,11 +1,11 @@
 {
     "game": "Refunct",
-    "world_version": "2.1.0",
+    "world_version": "2.2.0",
     "minimum_ap_version": "0.6.7",
     "authors": [
         "Spineraks"
     ],
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_refunct-2.1.0-py3-none-any.whl#sha256=53746ef2fb61292063540acc101aefc8aca4e56015b5e7d2079112100b654b75",
-    "disk_space_kb": 31,
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-31/worlds_refunct-2.2.0-py3-none-any.whl#sha256=14d90fc85bbbb832698b692ed7175f57c602aba7ef98da248ff093e4ec79d4c0",
+    "disk_space_kb": 32,
     "igdb_id": 13542
 }
