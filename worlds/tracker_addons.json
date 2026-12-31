@@ -1,0 +1,10 @@
+{
+  "game": "Universal Tracker Addons",
+  "world_version": "0.1.5",
+  "authors": [],
+  "version": 7,
+  "compatible_version": 7,
+  "minimum_ap_version": "0.6.2",
+  "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-31/worlds_tracker_addons-0.1.5-py3-none-any.whl#sha256=cdebc4169fdee5150eec1113456b475db7416af0e3c0e8b7d24afb5562f34a29",
+  "disk_space_kb": 5
+}
