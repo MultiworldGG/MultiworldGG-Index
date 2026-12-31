@@ -5,7 +5,7 @@
     "BatAtVideoGames"
   ],
   "minimum_ap_version": "0.6.8",
-  "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_silksong-0.6.1-py3-none-any.whl#sha256=b87a59af109d503ac8d5f57e13b357b1fca2dee738df218d9c2f5fdc38e3b499",
+  "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-31/worlds_silksong-0.6.1-py3-none-any.whl#sha256=f83517c1874d949badfd8d241b2ce7035819149c013af87f6b07ae4fa7eaf09f",
   "disk_space_kb": 6663,
   "igdb_id": 115289
 }
