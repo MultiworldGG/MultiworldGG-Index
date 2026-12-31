@@ -14,7 +14,7 @@
             "type": "client"
         }
     ],
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_xenobladex-0.3.4-py3-none-any.whl#sha256=9a56516867cbad1f2cae94fa081766e8e2211138c9c91aa67882762067cfb52d",
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-31/worlds_xenobladex-0.3.4-py3-none-any.whl#sha256=5e01afd80a5ee8a7a7761661dcb2da7abc007c0ba4f40aab8362bc563527a5b9",
     "disk_space_kb": 352,
     "igdb_id": 2366
 }
