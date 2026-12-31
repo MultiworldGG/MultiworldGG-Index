@@ -2,11 +2,11 @@
     "compatible_version": 7,
     "version": 7,
     "game": "Metroid Fusion",
-    "world_version": "1.23.2",
+    "world_version": "1.23.3",
     "authors": [
         "StalledStorm"
     ],
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_metroidfusion-1.23.2-py3-none-any.whl#sha256=664a6a28a9169e853d4e1057d0826cdb6c02fd775afbe410d03d769f90ab4232",
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-31/worlds_metroidfusion-1.23.3-py3-none-any.whl#sha256=463f60ba35a99897e73989f5bb3e190927f71b5fede5f4a084a9ef04dc69057d",
     "disk_space_kb": 445,
     "igdb_id": 1104
 }
