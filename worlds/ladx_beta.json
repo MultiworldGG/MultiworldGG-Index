@@ -14,7 +14,7 @@
             "type": "client"
         }
     ],
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_ladx_beta-14.1.2-py3-none-any.whl#sha256=6780ff0103bae940279e41d3f618d96f7056693e90fa547c20999f864493c5b3",
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-31/worlds_ladx_beta-14.1.2-py3-none-any.whl#sha256=9da62d1f3fc51b0b717ee01c641c1e35b927dbb60a0e6c049bb38250618638a2",
     "disk_space_kb": 514,
     "igdb_id": 1028
 }
