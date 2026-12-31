@@ -1,6 +1,6 @@
 {
   "game": "Ratchet & Clank: Size Matters",
-  "world_version": "0.7.1",
+  "world_version": "0.7.2",
   "authors": [
     "Pangu",
     "Amondo",
@@ -16,7 +16,7 @@
       "description": "Launch the Client for connecting to Ratchet & Clank: Size Matters"
     }
   ],
-  "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_rac_size_matters-0.7.1-py3-none-any.whl#sha256=cabb08ab5876f3c7fcbdab1f7db2e24c3106454d1c2cd059f624930ac4e4927a",
-  "disk_space_kb": 1748,
+  "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-31/worlds_rac_size_matters-0.7.2-py3-none-any.whl#sha256=5ca825cf08013e8ee20f7c0d1fb815618ff4c79cc26bca12eac45a1fe53f6cd4",
+  "disk_space_kb": 1749,
   "igdb_id": 1791
 }
