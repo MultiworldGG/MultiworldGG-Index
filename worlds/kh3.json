@@ -5,7 +5,7 @@
   ],
   "license": "GPL-3.0-only",
   "minimum_ap_version": "0.6.8",
-  "world_version": "2.1.6",
+  "world_version": "2.2.0",
   "release_name": "KH3 client",
   "description": "Play Kingdom Hearts III in an Archipelago multiworld. Travel between worlds from the Garden of Assemblage, find items for yourself and other players through chests, battles, and minigames.",
   "components": [
@@ -24,7 +24,7 @@
       "description": "Generate KH3 player .pak files from a KH3 seed file or generated AP zip."
     }
   ],
-  "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_kh3-2.1.6-py3-none-any.whl#sha256=9e58474c06ebf18427d12b834c39c67785486cafa81440e3bd8b4c501459e9ed",
-  "disk_space_kb": 755,
+  "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-31/worlds_kh3-2.2.0-py3-none-any.whl#sha256=4614cd9bb7961d38efc92bb2db203cb814f92a107e8765ef5a23d9ad8245417c",
+  "disk_space_kb": 757,
   "igdb_id": 306474
 }
