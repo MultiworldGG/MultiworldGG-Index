@@ -6,7 +6,7 @@
         "NewSoupVi",
         "blastron"
     ],
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-08-30/worlds_witness-8.0.0-py3-none-any.whl#sha256=3c57d0d644e4fad6a0c58e9fb785c2df37df11ff4a6031604cf4dc11d79e39d2",
-    "disk_space_mb": 1,
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-31/worlds_witness-8.0.0-py3-none-any.whl#sha256=dc490a2456fcfb296f2c7c323352957ef737e961cdb1ed6f22dd5027374eb526",
+    "disk_space_kb": 170,
     "igdb_id": 5601
 }
