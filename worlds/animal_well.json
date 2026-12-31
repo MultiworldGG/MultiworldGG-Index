@@ -1,14 +1,16 @@
 {
     "game": "ANIMAL WELL",
     "minimum_ap_version": "0.6.4",
-    "world_version": "0.5.6",
+    "world_version": "0.5.7",
     "compatible_version": 7,
     "version": 7,
     "authors": [
         "ScipioWright",
         "RoobyRoo",
         "Franklesby",
-        "Dicene"
+        "Dicene",
+        "Froggle",
+        "Dregu"
     ],
     "components": [
         {
@@ -16,7 +18,7 @@
             "type": "client"
         }
     ],
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_animal_well-0.5.6-py3-none-any.whl#sha256=f11ddc6b065d1f0aeb68b54eede40f2ceae687f122fcd316795f7ec8d9a2275f",
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-31/worlds_animal_well-0.5.7-py3-none-any.whl#sha256=4fb4f131cd7028817e888d492b4743651df9b56be30ddae1a532a70980c95a0b",
     "disk_space_kb": 84,
     "igdb_id": 191435
 }
