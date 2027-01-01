@@ -14,7 +14,7 @@
             "type": "client"
         }
     ],
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_wargroove2-1.1.15-py3-none-any.whl#sha256=2ebea71d3b4d1882115d7f46649c7dbe4f5afa6e12ac1d9c83279075f9f91a31",
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-31/worlds_wargroove2-1.1.15-py3-none-any.whl#sha256=b3d1453084bdb912c6b5432229f64dffee38255afa57df809e30d796ed9f56db",
     "disk_space_kb": 1894,
     "igdb_id": 27441
 }

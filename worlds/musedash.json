@@ -3,9 +3,9 @@
     "authors": [
         "DeamonHunter"
     ],
-    "world_version": "1.5.39",
+    "world_version": "1.5.40",
     "minimum_ap_version": "0.6.3",
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_musedash-1.5.39-py3-none-any.whl#sha256=330752b28e6eb826ed09c1b52c5e245558098e52a10878b393bce738f2899d0d",
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-31/worlds_musedash-1.5.40-py3-none-any.whl#sha256=eccba0cd1fa37348b0a347b9e55e43c742bb2b272e747d9d00f57e55653702a4",
     "disk_space_kb": 40,
     "igdb_id": 86316
 }

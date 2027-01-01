@@ -1,6 +1,6 @@
 {
     "minimum_ap_version": "0.6.7",
-    "world_version": "0.3.2",
+    "world_version": "0.3.3",
     "authors": [
         "Noka",
         "ArsonAssassin"
@@ -14,7 +14,7 @@
             "type": "client"
         }
     ],
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_dsr-0.3.2-py3-none-any.whl#sha256=02bec64f056738a8d069332d301b2a82782c969415a65898a7b8923d8d6486a4",
-    "disk_space_kb": 78,
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-31/worlds_dsr-0.3.3-py3-none-any.whl#sha256=26a57891de6343645d6777b6803112d72f2f2013d2af149bb280172e5030c4eb",
+    "disk_space_kb": 79,
     "igdb_id": 81085
 }

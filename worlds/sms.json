@@ -14,7 +14,7 @@
             "type": "client"
         }
     ],
-    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_sms-0.6.6-py3-none-any.whl#sha256=cd30c38df83ea87d7fe27bddd30c5b6c8f86cd9748cb59c6b65aab7c8eb2439e",
+    "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-31/worlds_sms-0.6.6-py3-none-any.whl#sha256=4a929f99eed759216150b1f07a429cf36307264922f5f5be76714bd8ee4bef39",
     "disk_space_kb": 132,
     "igdb_id": 1075
 }

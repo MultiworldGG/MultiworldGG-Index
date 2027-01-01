@@ -1,6 +1,6 @@
 {
   "game": "Universal Tracker",
-  "world_version": "0.3.9",
+  "world_version": "0.3.10",
   "authors": [],
   "version": 7,
   "compatible_version": 7,
@@ -11,6 +11,6 @@
       "type": "client"
     }
   ],
-  "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-20/worlds_tracker-0.3.9-py3-none-any.whl#sha256=1b970e88329a785a4669b9678a7f375312aeeee77f6ba12c935f0635c32f2668",
+  "module_location": "https://github.com/MultiworldGG/MultiworldGG-Beta/releases/download/worlds-wheels-2026-12-31/worlds_tracker-0.3.10-py3-none-any.whl#sha256=163da41fbe6c679b85282e0bdf092f636e63bcad116d327a1e42b16478703b05",
   "disk_space_kb": 102
 }
