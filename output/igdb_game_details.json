@@ -9872,6 +9872,31 @@
         ],
         "release_date": ""
     },
+    "tracker_addons": {
+        "igdb_id": "",
+        "cover_url": "",
+        "artwork_url": "",
+        "key_art_url": "",
+        "game_name": "Universal Tracker Addons",
+        "igdb_name": "",
+        "age_rating": "MW",
+        "rating": [],
+        "player_perspectives": [],
+        "genres": [
+            "Multiplayer"
+        ],
+        "themes": [],
+        "platforms": [
+            "Archipelago"
+        ],
+        "storyline": "",
+        "keywords": [
+            "hints",
+            "archipelago",
+            "multiworld"
+        ],
+        "release_date": ""
+    },
     "trackmania": {
         "igdb_id": "133807",
         "cover_url": "https://images.igdb.com/igdb/image/upload/t_thumb/cobh9g.png",
